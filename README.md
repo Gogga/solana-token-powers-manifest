@@ -29,7 +29,8 @@ It stores one manifest per subject (a program or a mint) in the account derived 
 - **No admin, and no other instruction.** A deployed program has no upgrade authority.
 
 What the account holds: the subject and its kind, the code hash and deploy slot the manifest is bound to, who wrote
-it and when, the SHA-256 of the manifest's JSON, and a URI or the JSON itself.
+it and when, the SHA-256 of the manifest's JSON, and a URI or the JSON itself. In practice it is the URI: one
+transaction has room for about 800 bytes of URI and JSON together, and a real manifest is larger.
 
 Because the program accepts a write only from the subject's authority at that moment, and can no longer be changed,
 an account it owns was written by that authority. A reader needs no transaction history to know it.
@@ -73,6 +74,11 @@ deployed 3 December 2026. Its source is commit `a3d0628`; the record is in `depl
 | Upgrade authority | none |
 
 Version 1 is not a verified build and carries no `security.txt`.
+
+## Examples
+
+`examples/` has two worked manifests on devnet, one for a mint whose authorities are held directly and one for a
+mint whose authorities are held by a program, with the addresses to read them from.
 
 ## Build and test
 

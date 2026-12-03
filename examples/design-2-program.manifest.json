@@ -1,0 +1,108 @@
+{
+  "powers_manifest": 1,
+  "subject": "DpxWGUthgK7jB48yNJ1TJcfFJ8wNy2WJhyEJxLWL7BYM",
+  "code_hash": "07d4b3b5e659cf6191263f36b0068ac9e22c109ac7f398183ff6e8e4630f9ebe",
+  "deploy_slot": 529167786,
+  "terms": [
+    {
+      "id": "TERMS-1",
+      "title": "Example terms for a devnet test asset (simulated)",
+      "uri": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/examples/example-terms.md",
+      "sha256": "874b06660420a210e209b5bc02911dca6575c2404cc5b2dae7bf65afc5ad07d9"
+    }
+  ],
+  "powers": [
+    {
+      "id": "mint:mintAuthority",
+      "action": "mint",
+      "held_by": {
+        "address": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR",
+        "via": "mint.mintAuthority"
+      },
+      "controlled_by": {
+        "kind": "program",
+        "address": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR"
+      },
+      "conditions": "Only against shares delivered to the custodian, one token for one share.",
+      "terms_ref": "TERMS-1 §2",
+      "active": true
+    },
+    {
+      "id": "freeze-account:freezeAuthority",
+      "action": "freeze-account",
+      "held_by": {
+        "address": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR",
+        "via": "mint.freezeAuthority"
+      },
+      "controlled_by": {
+        "kind": "program",
+        "address": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR"
+      },
+      "conditions": "Only on an order of a court or a regulator, or to comply with sanctions law. The holder is told within one business day.",
+      "terms_ref": "TERMS-1 §4",
+      "active": true
+    },
+    {
+      "id": "update-metadata:metadataPointer",
+      "action": "update-metadata",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.metadataPointer"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "The name, the symbol and the documents the token points to may be corrected. A change is announced on the issuer's site.",
+      "terms_ref": "TERMS-1 §7",
+      "active": true
+    },
+    {
+      "id": "transfer-any:permanentDelegate",
+      "action": "transfer-any",
+      "held_by": {
+        "address": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR",
+        "via": "mint.permanentDelegate"
+      },
+      "controlled_by": {
+        "kind": "program",
+        "address": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR"
+      },
+      "conditions": "Only to carry out a court order, or to return tokens sent to a wrong address at the holder's request.",
+      "terms_ref": "TERMS-1 §5",
+      "active": true
+    },
+    {
+      "id": "update-metadata:tokenMetadata",
+      "action": "update-metadata",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.tokenMetadata"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "The name, the symbol and the documents the token points to may be corrected. A change is announced on the issuer's site.",
+      "terms_ref": "TERMS-1 §7",
+      "active": true
+    },
+    {
+      "id": "upgrade-program:2Ss3Zxz3xkvB14Jnw9Qi2ymphgEGEgU57RUkveuLP5uy",
+      "action": "upgrade-program",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "programData.upgradeAuthority (2Ss3Zxz3xkvB14Jnw9Qi2ymphgEGEgU57RUkveuLP5uy)"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "Changes are announced 14 days ahead, except security fixes, which are announced when made.",
+      "terms_ref": "TERMS-1 §8",
+      "active": true
+    }
+  ],
+  "invariants": [],
+  "contact": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/SECURITY.md"
+}

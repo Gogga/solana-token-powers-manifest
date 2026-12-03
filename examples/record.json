@@ -1,0 +1,50 @@
+{
+ "cluster": "https://api.devnet.solana.com",
+ "manifestProgram": "PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs",
+ "writer": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+ "at": "2026-12-03T22:03:58.635Z",
+ "design1": {
+  "mint": "6ZKNPxydiUGbMGaWrEYgBv4bza7HbqvGYMNWgigeeo7c",
+  "draftPowers": [
+   "mint",
+   "freeze-account",
+   "update-metadata",
+   "transfer-any",
+   "pause",
+   "update-metadata"
+  ],
+  "signature": "2FzmgjKTeCLSgSqNPfSBr239qkz2rUTpEtivrv7T9TdSQCGBCFDAfsYbwu1poUJyxkHJKZntAXgESd9PrG4Qjeax",
+  "manifestAccount": "Ah7gBnq8QfvMmkT6PLHGC9522oCPjjnGvJ4ZsJmhVfAJ",
+  "contentHash": "2b436556661be3c80f137ecfd6c6691c891697d93f1ff7db1d573372ecfefd1c",
+  "uri": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/examples/design-1-direct.manifest.json",
+  "verifyExit": 0,
+  "storedExit": 0
+ },
+ "design2": {
+  "mint": "DpxWGUthgK7jB48yNJ1TJcfFJ8wNy2WJhyEJxLWL7BYM",
+  "draftPowers": [
+   "mint",
+   "freeze-account",
+   "update-metadata",
+   "transfer-any",
+   "update-metadata",
+   "upgrade-program"
+  ],
+  "signature": "3nNcWMwDStPS3DDPXUmZtRKzyv54LhqNX95wSPyVRqjfLRCKZhVywc9TWJiSGp67aqoYQhWrJ2wTX1sFccAe9Kzd",
+  "manifestAccount": "FKkg6fTsxq3BdHhPhZGuXG5KTRtGFuv1i5aHkbG62nDQ",
+  "contentHash": "f4db3568ad82a144acd8d20c9fe343576e2fc5d46cac8248a5766e874649b9e3",
+  "uri": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/examples/design-2-program.manifest.json",
+  "verifyExit": 0,
+  "storedExit": 0,
+  "standInProgram": "2Ss3Zxz3xkvB14Jnw9Qi2ymphgEGEgU57RUkveuLP5uy",
+  "programData": "B4iYuasaKokt1SQVHrK2yVEyYGvMTSCaJDUX9Jb4uKyf",
+  "authorityAccount": "DpPcbhuWexYoWStGfzFwTGuSUumFeq1rjSX8bez6g6jR",
+  "programManifest": {
+   "signature": "5XefSayu9npiMBHTRu4UR86VHeQUMDUjWeu9nqjf9SsrFQJLPXcuyePkEX4vChq54GJar7Vk3R8qVmwquyKGhmVJ",
+   "manifestAccount": "6bwNthrQQMK2JhmWiuurFHREdBqgSJzMPRgsyaLxSbfb",
+   "contentHash": "f4db3568ad82a144acd8d20c9fe343576e2fc5d46cac8248a5766e874649b9e3",
+   "uri": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/examples/design-2-program.manifest.json"
+  },
+  "programStoredExit": 0
+ }
+}

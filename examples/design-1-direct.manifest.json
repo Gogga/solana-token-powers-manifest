@@ -1,0 +1,107 @@
+{
+  "powers_manifest": 1,
+  "subject": "6ZKNPxydiUGbMGaWrEYgBv4bza7HbqvGYMNWgigeeo7c",
+  "code_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "terms": [
+    {
+      "id": "TERMS-1",
+      "title": "Example terms for a devnet test asset (simulated)",
+      "uri": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/examples/example-terms.md",
+      "sha256": "874b06660420a210e209b5bc02911dca6575c2404cc5b2dae7bf65afc5ad07d9"
+    }
+  ],
+  "powers": [
+    {
+      "id": "mint:mintAuthority",
+      "action": "mint",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.mintAuthority"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "Only against shares delivered to the custodian, one token for one share.",
+      "terms_ref": "TERMS-1 §2",
+      "active": true
+    },
+    {
+      "id": "freeze-account:freezeAuthority",
+      "action": "freeze-account",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.freezeAuthority"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "Only on an order of a court or a regulator, or to comply with sanctions law. The holder is told within one business day.",
+      "terms_ref": "TERMS-1 §4",
+      "active": true
+    },
+    {
+      "id": "update-metadata:metadataPointer",
+      "action": "update-metadata",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.metadataPointer"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "The name, the symbol and the documents the token points to may be corrected. A change is announced on the issuer's site.",
+      "terms_ref": "TERMS-1 §7",
+      "active": true
+    },
+    {
+      "id": "transfer-any:permanentDelegate",
+      "action": "transfer-any",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.permanentDelegate"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "Only to carry out a court order, or to return tokens sent to a wrong address at the holder's request.",
+      "terms_ref": "TERMS-1 §5",
+      "active": true
+    },
+    {
+      "id": "pause:pausableConfig",
+      "action": "pause",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.pausableConfig"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "Only while the share's trading is suspended or a security fault is being fixed, for at most 72 hours without a public notice.",
+      "terms_ref": "TERMS-1 §6",
+      "active": true
+    },
+    {
+      "id": "update-metadata:tokenMetadata",
+      "action": "update-metadata",
+      "held_by": {
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+        "via": "mint.tokenMetadata"
+      },
+      "controlled_by": {
+        "kind": "key",
+        "address": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg"
+      },
+      "conditions": "The name, the symbol and the documents the token points to may be corrected. A change is announced on the issuer's site.",
+      "terms_ref": "TERMS-1 §7",
+      "active": true
+    }
+  ],
+  "invariants": [],
+  "contact": "https://github.com/Gogga/solana-token-powers-manifest/blob/main/SECURITY.md"
+}
