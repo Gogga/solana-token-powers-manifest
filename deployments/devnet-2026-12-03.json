@@ -1,0 +1,16 @@
+{
+ "cluster": "https://api.devnet.solana.com",
+ "program": "4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW",
+ "programData": "6GzFxWUCjFPYSHBNEVHj4mVGK8MNrnWff1e1S1nkEkW4",
+ "immutable": true,
+ "elfSha256": "50c4ff1d5253be6b9871377fce5331e17028b0b64e6da3c4ec8318f68aaa520c",
+ "codeHash": "ec20ea8ce527b67b2f81e97b66a249b7191866d4d855fc6b96c10277801dea5e",
+ "codeHashNote": "SHA-256 of the executable with trailing zeros removed, the rule of solana-verify get-program-hash and of code_hash; read from the chain 3.12.2026 with programFacts. elfSha256 is the file untrimmed.",
+ "testMint": "516mG6fG5SwmmZDoFAZJBnmKnDjDbvuiFD3xdMwMXezB",
+ "testManifest": "EtToRhu3bgjBdDQymTUrPHRwxGVywcNXFiiVtjJryG7D",
+ "writeSignature": "54g2nBSre8kaA9EWHNgUsTPUz8wprd9EPzmbDDDJmsKSx1DpghqgfEz5Q7Fg1GzfdKCU1Fx8n3mokLVczSLckMth",
+ "at": "2026-12-03T12:07:37.427Z",
+ "note": "The rule manifest program on Solana devnet, immutable (no upgrade authority). Built with the official cargo-build-sbf of Agave 4.4.2 and platform-tools v1.53. Checked independently: solana program show (Authority: none, 81,512 bytes), solana program dump (the same SHA-256 as dist/rule_manifest.so), and a TypeScript client reading the test manifest back.",
+ "explorer": "https://explorer.solana.com/address/4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW?cluster=devnet",
+ "devnetVersion": "Agave 4.5.0-rc.1 (feature set 1591744305)"
+}
