@@ -42,11 +42,25 @@ what is missing.
 
 ## Status
 
-**Version 2 is the source on `main`. It is not deployed yet.** It adds the metadata authority as a mint's writer,
-the stricter mint check and a `security.txt` in the program. It will be deployed from a verifiable build
-(`solana-verify build`), so that the explorer can show the program as verified against this repository, and then
-made immutable. Version 2 gets a new program address, a new seed and a new account discriminator (`PWRMANIF`,
-version byte 2), so the two versions never read each other's accounts.
+**Version 2 is on Solana devnet, immutable:** `PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs`
+([explorer](https://explorer.solana.com/address/PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs?cluster=devnet)),
+deployed 3 December 2026 at slot 529,140,282. The record is in `deployments/devnet-2026-12-03-v2.json`.
+
+| Version 2 | |
+|---|---|
+| Program file | `dist/powers_manifest.so`, 82,760 bytes, SHA-256 `9df62061c2f1f1272f0720eb01aa1dde42157b68972242758b0c85a72020aacb` |
+| Code hash on chain | `07d4b3b5e659cf6191263f36b0068ac9e22c109ac7f398183ff6e8e4630f9ebe`, as `solana-verify get-program-hash` reports it |
+| Build | `solana-verify build --arch v3` at commit `29c55cd`: the same hash |
+| Upgrade authority | none |
+| `security.txt` | in the program |
+
+Version 2 adds the metadata authority as a mint's writer, the stricter mint check and the `security.txt`. It has
+its own seed and account discriminator (`PWRMANIF`, version byte 2), so the two versions never read each other's
+accounts. Its first manifest on devnet is for a test mint whose metadata update authority wrote it while another
+key held the mint authority.
+
+Anyone can check the build: build as under "Build and test" and compare the hash with the chain. The explorer's
+"verified" mark comes from a remote verification service and is not requested yet.
 
 **Version 1 is on Solana devnet, immutable:** `4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW`
 ([explorer](https://explorer.solana.com/address/4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW?cluster=devnet)),

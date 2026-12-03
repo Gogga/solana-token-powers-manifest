@@ -1,0 +1,26 @@
+{
+ "version": 2,
+ "cluster": "https://api.devnet.solana.com",
+ "program": "PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs",
+ "programData": "4cEYueHh8QrkZ2Xsridvzd24urNphqoed4MJjz97q3Kb",
+ "deploySlot": 529140282,
+ "immutable": true,
+ "elfSha256": "9df62061c2f1f1272f0720eb01aa1dde42157b68972242758b0c85a72020aacb",
+ "codeHash": "07d4b3b5e659cf6191263f36b0068ac9e22c109ac7f398183ff6e8e4630f9ebe",
+ "codeHashNote": "The hash solana-verify get-program-hash reports for the program on devnet, and solana-verify get-executable-hash for dist/powers_manifest.so: the same. elfSha256 is the file untrimmed.",
+ "build": {
+  "sourceCommit": "29c55cd",
+  "command": "solana-verify build --arch v3",
+  "image": "solanafoundation/solana-verifiable-build@sha256:12fd4c0a0790f0fc41ef74b0cdb6bccc167ba6137eb1adb749bac649481c86bd",
+  "toolchain": "cargo-build-sbf 4.3.0, platform-tools v1.57",
+  "note": "Built twice in the image with the same bytes. Where it was built, the image's cargo could not reach crates.io without the build machine's proxy certificate, so the image was run with that certificate mounted and the command solana-verify itself runs (cargo build-sbf --arch v3 -- --config registries.crates-io.protocol=\"sparse\" --locked, in /build). A build with solana-verify on a machine without such a proxy has not been run yet; it should give the same hash."
+ },
+ "testMint": "6WSj9YcHwinz6RJ5264EkUhGNwvdiqvQLWt6hKbaMpHE",
+ "testMintWriter": "the metadata update authority (the mint authority is another key)",
+ "writtenBy": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+ "testManifest": "FgeqB62daZZr66k9VHBAjjDFfaTTzRWA2e9UQmmYuNo8",
+ "writeSignature": "25wHMkgLdqY8dDA8mHMccMUq9SK3b5kefuCY8NtKw9C8TNWUYWHGk3fVnYUneh1396HxvRSo81p4Uaf3j95jnjE6",
+ "at": "2026-12-03T20:13:42.807Z",
+ "checks": "9 host tests; 21 checks with real Token-2022 transactions in LiteSVM against this file; a full deploy, removal of the upgrade authority and first write rehearsed on a local validator (Agave 4.4.2) before devnet.",
+ "explorer": "https://explorer.solana.com/address/PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs?cluster=devnet"
+}
