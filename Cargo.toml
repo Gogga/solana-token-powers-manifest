@@ -18,5 +18,9 @@ solana-security-txt = "=1.1.1"
 
 [workspace]
 
+# the toolchain of the verifiable build (solana-verify picks its Docker image from this)
+[workspace.metadata.cli]
+solana = "4.3.0"
+
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))', 'cfg(feature, values("custom-heap", "custom-panic"))'] }

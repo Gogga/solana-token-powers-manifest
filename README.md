@@ -67,8 +67,13 @@ cargo test                                          # the logic and the encoding
 cargo-build-sbf --tools-version v1.53 -- --locked   # the program, with Agave 4.4.2's cargo-build-sbf
 ```
 
-To reproduce the build that a deployment is verified against: `solana-verify build` (it builds in a pinned Docker
-image), then `solana-verify get-executable-hash target/deploy/powers_manifest.so`.
+To reproduce the build a deployment is verified against (it builds in a pinned Docker image, chosen from
+`[workspace.metadata.cli]` in `Cargo.toml`):
+
+```bash
+solana-verify build --arch v3
+solana-verify get-executable-hash target/deploy/powers_manifest.so
+```
 
 `tests/vector.json` holds one instruction and one account as bytes, so a client in another language can check that
 it encodes and reads them the same way.
