@@ -50,7 +50,7 @@ version byte 2), so the two versions never read each other's accounts.
 
 **Version 1 is on Solana devnet, immutable:** `4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW`
 ([explorer](https://explorer.solana.com/address/4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW?cluster=devnet)),
-deployed 3 December 2026. Its source is the tag `v1-devnet`; the record is in `deployments/devnet-2026-12-03.json`.
+deployed 3 December 2026. Its source is commit `a3d0628`; the record is in `deployments/devnet-2026-12-03.json`.
 
 | Version 1 | |
 |---|---|
