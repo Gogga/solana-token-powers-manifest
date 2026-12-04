@@ -64,13 +64,16 @@ Anyone can check the build: build as under "Build and test" and compare the hash
 2026 a fresh clone of this public repository at commit `29c55cd` was built in the pinned image and gave the same
 file (SHA-256 `9df62061…aacb`) and the same code hash as the program on devnet.
 
-The explorer's "verified" mark comes from a remote verification service. The build parameters are written on
-devnet for it (repository, commit, library `powers_manifest`, `--arch v3`, the build image), uploaded by
-`95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg`, the key that deployed the program; the program has no upgrade
-authority left to upload them. The service for devnet (`verify-devnet.osec.io`) took the job from that uploader. A
-first job failed because the service had no build image for Solana 4.3.0; a second, with the image named, had no
-result when this was written, the service answering with errors. `deployments/devnet-2026-12-03-v2.json` has the
-transactions and job ids. The mark is therefore not in place yet.
+**Verified build.** On 4 December 2026 the remote verification service for devnet (`verify-devnet.osec.io`) built
+this repository at commit `29c55cd` itself and got the hash of the program on chain
+(`07d4b3b5…9ebe`): job `0fd96abf-2709-47f2-836d-3bcf24ffd12f`, status at
+<https://verify-devnet.osec.io/status/PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs>. The build parameters are
+written on devnet (repository, commit, library `powers_manifest`, `--arch v3`, the build image), uploaded by
+`95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg`, the key that deployed the program: the program has no upgrade
+authority left to upload them, and the service accepts the uploader for a frozen program. The image had to be
+named, since the service had none for Solana 4.3.0 by default; `deployments/devnet-2026-12-03-v2.json` has the
+transactions and the jobs, the two that failed included. Whether an explorer shows its mark for a devnet program
+is the explorer's choice and is not checked here.
 
 **Version 1 is on Solana devnet, immutable:** `4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW`
 ([explorer](https://explorer.solana.com/address/4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW?cluster=devnet)),

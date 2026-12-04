@@ -53,9 +53,15 @@
    },
    {
     "id": "ac6182d9-f9b4-4fd5-9549-20cb04e1a903",
-    "result": "unknown on 4 December 2026: the service answered 504 and then 503 while the job ran"
+    "result": "failed with no log: the service answered 504 and then 503 while the job ran"
+   },
+   {
+    "id": "0fd96abf-2709-47f2-836d-3bcf24ffd12f",
+    "result": "verified: the service's own build of the repository at 29c55cda1b902d4dd30971c0d9953b674d1993c8 has the executable hash 07d4b3b5e659cf6191263f36b0068ac9e22c109ac7f398183ff6e8e4630f9ebe, the same as the program on chain"
    }
   ],
-  "status": "not verified by the service yet; the service reports the program as frozen with the on-chain hash 07d4b3b5…9ebe"
+  "status": "verified by the service on 4 December 2026 (is_verified true, frozen)",
+  "statusUrl": "https://verify-devnet.osec.io/status/PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs",
+  "forMainnet": "Name the build image in the parameters. An immutable program is accepted with the deploying key as uploader, so the upgrade authority can be removed before the upload; uploading before removing it is the order the tool's help describes and needs no such acceptance."
  }
 }
