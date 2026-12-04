@@ -60,8 +60,17 @@ its own seed and account discriminator (`PWRMANIF`, version byte 2), so the two 
 accounts. Its first manifest on devnet is for a test mint whose metadata update authority wrote it while another
 key held the mint authority.
 
-Anyone can check the build: build as under "Build and test" and compare the hash with the chain. The explorer's
-"verified" mark comes from a remote verification service and is not requested yet.
+Anyone can check the build: build as under "Build and test" and compare the hash with the chain. On 4 December
+2026 a fresh clone of this public repository at commit `29c55cd` was built in the pinned image and gave the same
+file (SHA-256 `9df62061…aacb`) and the same code hash as the program on devnet.
+
+The explorer's "verified" mark comes from a remote verification service. The build parameters are written on
+devnet for it (repository, commit, library `powers_manifest`, `--arch v3`, the build image), uploaded by
+`95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg`, the key that deployed the program; the program has no upgrade
+authority left to upload them. The service for devnet (`verify-devnet.osec.io`) took the job from that uploader. A
+first job failed because the service had no build image for Solana 4.3.0; a second, with the image named, had no
+result when this was written, the service answering with errors. `deployments/devnet-2026-12-03-v2.json` has the
+transactions and job ids. The mark is therefore not in place yet.
 
 **Version 1 is on Solana devnet, immutable:** `4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW`
 ([explorer](https://explorer.solana.com/address/4yX13qvsNvEu7SWKi1J3AFM1TDpW25kWVtezZKYawZaW?cluster=devnet)),

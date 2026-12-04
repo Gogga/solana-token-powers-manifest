@@ -13,7 +13,7 @@
   "command": "solana-verify build --arch v3",
   "image": "solanafoundation/solana-verifiable-build@sha256:12fd4c0a0790f0fc41ef74b0cdb6bccc167ba6137eb1adb749bac649481c86bd",
   "toolchain": "cargo-build-sbf 4.3.0, platform-tools v1.57",
-  "note": "Built twice in the image with the same bytes. Where it was built, the image's cargo could not reach crates.io without the build machine's proxy certificate, so the image was run with that certificate mounted and the command solana-verify itself runs (cargo build-sbf --arch v3 -- --config registries.crates-io.protocol=\"sparse\" --locked, in /build). A build with solana-verify on a machine without such a proxy has not been run yet; it should give the same hash."
+  "note": "Built twice in the image with the same bytes. Where it was built, the image's cargo could not reach crates.io without the build machine's proxy certificate, so the image was run with that certificate mounted and the command solana-verify itself runs (cargo build-sbf --arch v3 -- --config registries.crates-io.protocol=\"sparse\" --locked, in /build). A build by solana-verify itself on a machine without such a proxy has not been run yet; it should give the same hash."
  },
  "testMint": "6WSj9YcHwinz6RJ5264EkUhGNwvdiqvQLWt6hKbaMpHE",
  "testMintWriter": "the metadata update authority (the mint authority is another key)",
@@ -22,5 +22,40 @@
  "writeSignature": "25wHMkgLdqY8dDA8mHMccMUq9SK3b5kefuCY8NtKw9C8TNWUYWHGk3fVnYUneh1396HxvRSo81p4Uaf3j95jnjE6",
  "at": "2026-12-03T20:13:42.807Z",
  "checks": "9 host tests; 21 checks with real Token-2022 transactions in LiteSVM against this file; a full deploy, removal of the upgrade authority and first write rehearsed on a local validator (Agave 4.4.2) before devnet.",
- "explorer": "https://explorer.solana.com/address/PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs?cluster=devnet"
+ "explorer": "https://explorer.solana.com/address/PfCN13LS2JqJN8bqCUmfx2wsJaSo2RboWv6LZnhpJAs?cluster=devnet",
+ "reproducedFromPublicRepository": {
+  "date": "2026-12-04",
+  "repository": "https://github.com/Gogga/solana-token-powers-manifest",
+  "commit": "29c55cda1b902d4dd30971c0d9953b674d1993c8",
+  "how": "a fresh clone, built in the same image with the same command as above",
+  "elfSha256": "9df62061c2f1f1272f0720eb01aa1dde42157b68972242758b0c85a72020aacb",
+  "codeHash": "07d4b3b5e659cf6191263f36b0068ac9e22c109ac7f398183ff6e8e4630f9ebe",
+  "result": "the same as the program on devnet"
+ },
+ "remoteVerification": {
+  "service": "https://verify-devnet.osec.io",
+  "uploader": "95oDJmaMp93qYVjBFXd5guyNo1AmU7KJmG2yVn8T2ntg",
+  "uploaderNote": "the key that deployed the program; the program is immutable, so no upgrade authority exists to upload the parameters",
+  "uploads": [
+   {
+    "signature": "337WdvohYGvp45ni5u18coSoJY5vjBnwCcP5HME8vbUjcw5kEXc6r15zTJTDsBbuGUikFDuPFqWLHUKzYhfGbdsX",
+    "parameters": "--library-name powers_manifest --arch v3"
+   },
+   {
+    "signature": "2K2xmqpN3NLms3wVxvUPLih3nJrZNDKfoMY8QLfRuq3gozfkwdc1LnWp3FA8HSJQ4n87SUnBiKUSTf2eG6PuoRMn",
+    "parameters": "--library-name powers_manifest --arch v3 --base-image solanafoundation/solana-verifiable-build@sha256:12fd4c0a0790f0fc41ef74b0cdb6bccc167ba6137eb1adb749bac649481c86bd"
+   }
+  ],
+  "jobs": [
+   {
+    "id": "16fc1378-2520-410f-b749-81570a3c4989",
+    "result": "failed: the service found no compatible Docker image for Solana version 4.3.0"
+   },
+   {
+    "id": "ac6182d9-f9b4-4fd5-9549-20cb04e1a903",
+    "result": "unknown on 4 December 2026: the service answered 504 and then 503 while the job ran"
+   }
+  ],
+  "status": "not verified by the service yet; the service reports the program as frozen with the on-chain hash 07d4b3b5…9ebe"
+ }
 }
